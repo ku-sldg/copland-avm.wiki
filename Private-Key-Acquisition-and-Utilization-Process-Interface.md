@@ -1,4 +1,4 @@
-# Private Key Acquisition and Utilization Interface
+# Private Key Acquisition and Utilization Process Interface
 
 It is important that a securely generated and protect private key can be acquired and utilized by an AM. This is a fundamental assumption of a great deal of the Copland literature is that a strong identity can be established and verified via private keys and cryptographical methods.
 
