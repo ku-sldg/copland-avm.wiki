@@ -2,9 +2,37 @@
 
 On this page, the interfaces between what is defined as the Attestation Manager Core, and its external dependencies will be defined.
 
+## ASP Information and Invocation Interface
+
+In order to make the Attestation Manager more modular, we provide the ability to call external ASPs via a JSON interface. 
+The basic schema that this interface will take is shown below
+
+### AM Core <-> ASP Interface
+#### ASP Invocation
+Request:
+```
+{
+  type: "REQUEST",
+  component: "ASP",
+  action: "RUN" | "INFO",
+  payload: ASP_ID,
+  args?: JSON.ASP_ARGS
+}
+```
+Response:
+```
+{
+  type: "RESPONSE",
+  component: "ASP",
+  success: bool,
+  payload: Evidence | ASP_INFO
+}
+```
+
+
 ## Private Key Acquisition and Utilization Process Interface
 
-It is important that a securely generated and protect private key can be acquired and utilized by an AM. This is a fundamental assumption of a great deal of the Copland literature is that a strong identity can be established and verified via private keys and cryptographical methods.
+It is important that a securely generated and protected private key can be acquired and utilized by an AM. This is a fundamental assumption of a great deal of the Copland literature is that a strong identity can be established and verified via private keys and cryptographical methods.
 
 To help with the modularity of the AM, the acquisition and utilization of such a private key should be abstracted away behind an interface, so that the AM Core is dependency free, so long as a PKAUP (Private Key Acquisition and Utilization Process) exists. 
 In this document, we will outline the interface that such a PKAUP must satisfy in order for the AM Core to run correctly.
