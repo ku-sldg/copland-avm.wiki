@@ -28,7 +28,7 @@ Response:
   payload: Evidence | ASP_INFO
 }
 ```
-
+----------------
 
 ## Private Key Acquisition and Utilization Process Interface
 
@@ -62,3 +62,5 @@ Response:
 Utilization of a PK is only allowed after successful acquisition has occurred. Critically, a method for checking this must be developed and is being tracked by [this issue](https://github.com/ku-sldg/attestation-testbed/issues/43)
 
 As can be seen by the Response for Acquisition. A successful acquisition will return an ASP_UUID. The ASP pointed to by this ASP UUID will follow the [standard ASP JSON interface](./ASP-JSON-Interface)
+
+------------
