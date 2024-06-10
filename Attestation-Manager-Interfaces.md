@@ -11,8 +11,8 @@ Request:
 {
   type: "REQUEST",
   component: "PROTOCOL",
-  action: "RUN" | "NEGOTIATE",
-  payload?: CopPhrase,
+  action: "RUN" | "NEGOTIATE" | "APPRAISE",
+  payload?: CopPhrase | CopPhrase | (Term, Plc, Evidence, RawEv),
 }
 ```
 Response:
@@ -21,7 +21,7 @@ Response:
   type: "RESPONSE",
   component: "PROTOCOL",
   success: bool,
-  payload: Evidence | CopPhrase
+  payload: Evidence | CopPhrase | AppraisalResult
 }
 ```
 
