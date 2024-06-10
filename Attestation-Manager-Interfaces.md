@@ -2,6 +2,8 @@
 
 On this page, the interfaces between what is defined as the Attestation Manager Core, and its external dependencies will be defined.
 
+---------------------------
+
 ## ASP Information and Invocation Interface
 
 In order to make the Attestation Manager more modular, we provide the ability to call external ASPs via a JSON interface. 
