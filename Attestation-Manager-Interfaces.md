@@ -2,6 +2,29 @@
 
 On this page, the interfaces between what is defined as the Attestation Manager Core, and its external dependencies will be defined.
 
+## Top Level AM Interface
+
+At the highest level, the Attestation Manager accepts a few types of requests: Running an ASP, Negotiating a protocol to run, and (TODO ...)
+
+Request:
+```
+{
+  type: "REQUEST",
+  component: "PROTOCOL",
+  action: "RUN" | "NEGOTIATE",
+  payload?: CopPhrase,
+}
+```
+Response:
+```
+{
+  type: "RESPONSE",
+  component: "PROTOCOL",
+  success: bool,
+  payload: Evidence | CopPhrase
+}
+```
+
 ---------------------------
 
 ## ASP Information and Invocation Interface
