@@ -2,9 +2,7 @@
 
 In this page we will describe the basic (and canonical) JSON structures that will be utilized to represent Copland entities.
 
-## JSON Definitions
-
-### JSON.Map String String
+## JSON.Map String String
 
 The conversion of a Map String String to and from JSON is relatively straightforward.
 
@@ -13,7 +11,7 @@ Let $m$ represent a Map and $j$ represent JSON. $m \sim j$ represents that the m
 Given a map $\forall m : Map\ String\ String, j : JSON,\ m \sim j \iff (\forall k : String, v : String, m[k] = v \iff j[k] = v)$
 Utilizing this specification, one can easily convert Map String String to and from JSON.
 
-### JSON.FWD
+## JSON.FWD
 ```
 JSON.FWD := {
   "FWD_CONSTRUCTOR": "COMP"
@@ -29,7 +27,7 @@ JSON.FWD := {
 }
 ```
 
-### JSON.ASP_PARAMS
+## JSON.ASP_PARAMS
 ```
 JSON.ASP_PARAMS := {
   "ASP_ID": string,
@@ -39,7 +37,7 @@ JSON.ASP_PARAMS := {
 }
 ```
 
-### JSON.ASP
+## JSON.ASP
 ```
 JSON.ASP := {
   "ASP_CONSTRUCTOR": "NULL",
@@ -60,7 +58,15 @@ JSON.ASP := {
 }
 ``` 
 
-### JSON.Term
+## JSON.Split
+```
+JSON.Split := {
+  "split1": "ALL" | "NONE"
+  "split2": "ALL" | "NONE"
+}
+```
+
+## JSON.Term
 ```
 JSON.Term := {
   "TERM_CONSTRUCTOR": "asp"
