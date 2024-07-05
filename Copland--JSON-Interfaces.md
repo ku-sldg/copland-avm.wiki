@@ -2,6 +2,8 @@
 
 In this page we will describe the basic (and canonical) JSON structures that will be utilized to represent Copland entities.
 
+The schemas laid out on this page represent the 1.0 release of the Copland JSON Interface.
+
 ## JSON.Map String String
 
 The conversion of a Map String String to and from JSON is relatively straightforward.
