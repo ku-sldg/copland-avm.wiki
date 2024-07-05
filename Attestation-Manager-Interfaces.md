@@ -37,7 +37,7 @@ JSON.ProtocolRunResponse := {
 
 ### Protocol Negotiate
 
-It is worth nothing that while this endpoint exists in the Attestation Managers API, nothing will be server and it is not supported as of 1.0
+It is worth nothing that while this endpoint exists in the Attestation Managers API, it is not supported as of 1.0 and responses will not be generated.
 
 #### JSON.ProtocolNegotiateRequest
 ```
