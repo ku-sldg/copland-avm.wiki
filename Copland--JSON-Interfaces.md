@@ -2,7 +2,7 @@
 
 In this page we will describe the basic (and canonical) JSON structures that will be utilized to represent Copland entities.
 
-The schemas laid out on this page represent the 1.0 release of the Copland JSON Interface.
+The schemas laid out on this page represent the 1.0 release of the MAESTRO JSON Interface.
 
 ## JSON.Map String String
 
