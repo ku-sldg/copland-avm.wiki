@@ -31,7 +31,7 @@ JSON.ProtocolRunResponse := {
   "TYPE": "RESPONSE",
   "ACTION": "RUN",
   "SUCCESS": bool,
-  "PAYLOAD": JSON.Evidence
+  "PAYLOAD": JSON.RawEv
 }
 ```
 
