@@ -79,3 +79,11 @@ Additionally, if it really is necessary to have separate appraisal ASPs, then we
 (e.g. for the `P1` vs. `P2` hashing example, it would be possible to simply have two different ASP_IDs, `p1_hash` and `p2_hash`).
 Thus, we do not currently see value in implementing namespacing. This idea can be revisited in the future if we find our current hypothesized attestation environments do not match practical environments.
 
+or another option:
+
+3.  HSH under specifies the function to be applied to the data; and 'p1_hash' vs 'p2_hash' does not resolve the ambiguity, it likely only worsens it.  The ASP_IDs I recommend are HASH_SHA512 and HASH_SHA256, as these are two different functions, not different implementations of the same function.  Both P1 and P2 probably will have ASPs for both functions.  The appraiser will choose which to use in the Copland protocol, based on the golden hash value was computed.  
+
+ 'Sort' is an example for which different ASP's might use different implementations -- one might usa bubble sort, while another uses tree sort -- the results (should be) the same for either implementation, and so a single ASP_ID  'Sort' works fine). 
+
+In general, a new ASP_ID should begin with a formal definition of its measurement AND how the result is formatted.
+If someone proposes an ASP to generate the OS Version of the place, then one needs define the fields of desired output (e.g. OS name, major version, minor version, ...).  Different operating systems will require different implementations, but all return a value in the same format; so there is a single ASP_ID.
