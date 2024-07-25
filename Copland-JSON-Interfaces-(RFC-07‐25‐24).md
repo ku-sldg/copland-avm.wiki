@@ -47,17 +47,17 @@ JSON.ASP := {
   "ASP_CONSTRUCTOR": "CPY",
 } | {
   "ASP_CONSTRUCTOR": "ASPC",
-
-  "ASP_SP": string,
-  "ASP_FWD": JSON.FWD,
-  "ASP_PARAMS": JSON.ASP_PARAMS
+  "ASP_BODY":  [
+    string,          # "ASP_SP"
+    JSON.FWD,        # "ASP_FWD"
+    JSON.ASP_PARAMS  # "ASP_PARAMS"
 } | { 
   "ASP_CONSTRUCTOR": "SIG",
 } | { 
   "ASP_CONSTRUCTOR": "HSH",
 } | { 
   "ASP_CONSTRUCTOR": "ENC",
-  "ENC_PLC": STRING.Plc
+  "ASP_BODY": string  #  "ENC_PLC"
 }
 ``` 
 
