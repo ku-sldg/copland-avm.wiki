@@ -21,7 +21,7 @@ JSON.FWD := {
   "FWD_CONSTRUCTOR": "ENCR"
 } | { 
   "FWD_CONSTRUCTOR": "EXTD",
-  "EXTD_N": string # Meant to represent a natural number n
+  "FWD_BODY": string # Meant to represent a natural number n
 } | {
   "FWD_CONSTRUCTOR": "KILL"
 } | { 
