@@ -150,16 +150,20 @@ JSON.Evidence := {
   "EVIDENCE_CONSTRUCTOR": "mt",
 } | { 
   "EVIDENCE_CONSTRUCTOR": "nn",
-  "N_ID": string   # String representation of nat
+  "EVIDENCE_BODY":  string  # String representation of nat "N_ID"
 } | { 
   "EVIDENCE_CONSTRUCTOR": "uu",
-  "PLC": string,
-  "FWD": JSON.FWD,
-  "ASP_PARAMS": JSON.ASP_PARAMS,
-  "EVIDENCE": JSON.Evidence
+  "EVIDENCE_BODY":  [
+    string,           # "PLC"
+    JSON.FWD,         # "FWD"
+    JSON.ASP_PARAMS,  # "ASP_PARAMS"
+    JSON.Evidence.    # "EVIDENCE"
+  ]
 } | { 
   "EVIDENCE_CONSTRUCTOR": "ss",
-  "EVIDENCE1": JSON.Evidence,
-  "EVIDENCE2": JSON.Evidence
+  "EVIDENCE_BODY":  [
+    JSON.Evidence, # "EVIDENCE1"
+    JSON.Evidence  # "EVIDENCE2"
+  ]
 }
 ```
