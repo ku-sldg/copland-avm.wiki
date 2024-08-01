@@ -116,31 +116,40 @@ JSON.AppResultC := {
   "AppResultC_CONSTRUCTOR": "mtc_app"
 } | { 
   "AppResultC_CONSTRUCTOR": "nnc_app",
-  "N_ID": string     # String representation of natural number
-  "BS": string       # String representation of a BS
+  "AppResultC_BODY": [
+     string,     # String representation of natural number (N_ID)
+     string       # String representation of a BS
+   ]
 } | { 
   "AppResultC_CONSTRUCTOR": "ggc_app",
-  "PLC": string,
-  "ASP_PARAMS": JSON.ASP_PARAMS,
-  "RawEv": JSON.RawEv,
-  "AppResultC": JSON.AppResultC
+  "AppResultC_BODY": [
+    string,  # Plc
+    JSON.ASP_PARAMS,
+    JSON.RawEv,
+    JSON.AppResultC
+   ]
 } | { 
   "AppResultC_CONSTRUCTOR": "hhc_app",
-  "PLC": string,
-  "ASP_PARAMS": JSON.ASP_PARAMS,
-  "RawEv": JSON.RawEv,
-  "AppResultC": JSON.AppResultC
+  "AppResultC_BODY": [
+    string,  # Plc
+    JSON.ASP_PARAMS,
+    JSON.RawEv,
+    JSON.AppResultC
+   ]
 } | { 
   "AppResultC_CONSTRUCTOR": "eec_app",
-  "PLC": string,
-  "ASP_PARAMS": JSON.ASP_PARAMS,
-  "RawEv": JSON.RawEv,
-  "AppResultC": JSON.AppResultC
+  "AppResultC_BODY": [
+    string, # Plc
+    JSON.ASP_PARAMS,
+    JSON.RawEv,
+    JSON.AppResultC
+   ]
 } | {
-} | { 
   "AppResultC_CONSTRUCTOR": "ssc_app",
-  "AppResultC1": JSON.AppResultC,
-  "AppResultC2": JSON.AppResultC
+  "AppResultC_BODY": [
+    JSON.AppResultC,
+    JSON.AppResultC
+   ]
 }
 ```
 
