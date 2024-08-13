@@ -28,6 +28,7 @@ JSON.AttestationSession := {
 JSON.ProtocolRunRequest := {
   "TYPE": "REQUEST",
   "ACTION": "RUN", 
+  "ATTESTATION_SESSION": JSON.AttestationSession,
   "REQ_PLC": string,
   "TERM": JSON.Term,
   "RAWEV": JSON.RawEv
@@ -73,6 +74,7 @@ JSON.ProtocolNegotiateResponse := {
 JSON.ProtocolAppraiseRequest := {
   "TYPE": "REQUEST",
   "ACTION": "APPRAISE", 
+  "ATTESTATION_SESSION": JSON.AttestationSession,
   "TERM": JSON.Term,
   "REQ_PLC": string,
   "EVIDENCE": JSON.Evidence,
