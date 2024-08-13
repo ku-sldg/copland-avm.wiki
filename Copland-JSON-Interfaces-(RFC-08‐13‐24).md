@@ -110,6 +110,30 @@ JSON.RawEv := {
 }
 ```
 
+## JSON.Evidence
+```
+JSON.Evidence := {
+  "EVIDENCE_CONSTRUCTOR": "mt",
+} | { 
+  "EVIDENCE_CONSTRUCTOR": "nn",
+  "EVIDENCE_BODY":  string  # String representation of nat "N_ID"
+} | { 
+  "EVIDENCE_CONSTRUCTOR": "uu",
+  "EVIDENCE_BODY":  [
+    string,           # "PLC"
+    JSON.FWD,         # "FWD"
+    JSON.ASP_PARAMS,  # "ASP_PARAMS"
+    JSON.Evidence.    # "EVIDENCE"
+  ]
+} | { 
+  "EVIDENCE_CONSTRUCTOR": "ss",
+  "EVIDENCE_BODY":  [
+    JSON.Evidence, # "EVIDENCE1"
+    JSON.Evidence  # "EVIDENCE2"
+  ]
+}
+```
+
 ## JSON.AppResultC
 ```
 JSON.AppResultC := {
@@ -150,29 +174,5 @@ JSON.AppResultC := {
     JSON.AppResultC,
     JSON.AppResultC
    ]
-}
-```
-
-## JSON.Evidence
-```
-JSON.Evidence := {
-  "EVIDENCE_CONSTRUCTOR": "mt",
-} | { 
-  "EVIDENCE_CONSTRUCTOR": "nn",
-  "EVIDENCE_BODY":  string  # String representation of nat "N_ID"
-} | { 
-  "EVIDENCE_CONSTRUCTOR": "uu",
-  "EVIDENCE_BODY":  [
-    string,           # "PLC"
-    JSON.FWD,         # "FWD"
-    JSON.ASP_PARAMS,  # "ASP_PARAMS"
-    JSON.Evidence.    # "EVIDENCE"
-  ]
-} | { 
-  "EVIDENCE_CONSTRUCTOR": "ss",
-  "EVIDENCE_BODY":  [
-    JSON.Evidence, # "EVIDENCE1"
-    JSON.Evidence  # "EVIDENCE2"
-  ]
 }
 ```
