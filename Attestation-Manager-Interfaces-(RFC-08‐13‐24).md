@@ -12,6 +12,15 @@ At the highest level, the Attestation Manager accepts a few types of requests: R
 These different types of requests that can be serviced are outlined below in the
 Protocol Run, Negotiate, and Appraise sections.
 
+### Attestation Session
+```
+JSON.AttestationSession := {
+  "Session_Plc": string,  # Plc
+  "Plc_Mapping": JSON.Map string string, # Plc => UUID
+  "PubKey_Mapping": JSON.Map string string # Plc => PublicKey
+} 
+```
+
 ### Protocol Run
 
 #### JSON.ProtocolRunRequest
