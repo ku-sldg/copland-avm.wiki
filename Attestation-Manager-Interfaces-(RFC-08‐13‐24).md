@@ -108,8 +108,8 @@ The basic schema that this interface will take is shown below
   "ACTION": "ASP_RUN",
   "ASP_ID": string,
   "ASP_ARGS": JSON.Map string string,
-  "TARG_PLC": string,
-  "TARG": string,
+  "ASP_PLC": string,
+  "ASP_TARG_ID": string,
   "RAWEV": JSON.RawEv
 }
 ```
