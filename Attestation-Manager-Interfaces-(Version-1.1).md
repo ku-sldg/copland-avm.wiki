@@ -2,7 +2,7 @@
 
 On this page, the interfaces between what is defined as the Attestation Manager Core, and its external dependencies will be defined.
 
-The schemas laid out on this page represent the 1.0 release of the MAESTRO JSON Interface.
+The schemas laid out on this page represent the 1.1 release of the MAESTRO JSON Interface.
 
 You may frequently find yourself needing to refer to [the Copland JSON](./Copland--JSON-Interfaces.md) to fully understand some of the references made here.
 
