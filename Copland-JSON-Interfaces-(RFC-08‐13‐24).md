@@ -4,14 +4,14 @@ In this page we will describe the basic (and canonical) JSON structures that wil
 
 The schemas laid out on this page represent the 1.0 release of the MAESTRO JSON Interface.
 
-## JSON.Map String String
+## JSON.Map string string
 
-The conversion of a Map String String to and from JSON is relatively straightforward.
+The conversion of a Map string string to and from JSON is relatively straightforward.
 
 Let $m$ represent a Map and $j$ represent JSON. $m \sim j$ represents that the map $m$ is an accurate representation of the JSON $j$ and vice versa.
 
-Given a map $\forall m : Map\ String\ String, j : JSON,\ m \sim j \iff (\forall k : String, v : String, m[k] = v \iff j[k] = v)$
-Utilizing this specification, one can easily convert Map String String to and from JSON.
+Given a map $\forall m : Map\ string\ string, j : JSON,\ m \sim j \iff (\forall k : string, v : string, m[k] = v \iff j[k] = v)$
+Utilizing this specification, one can easily convert Map string string to and from JSON.
 
 ## JSON.FWD
 ```
@@ -33,7 +33,7 @@ JSON.FWD := {
 ```
 JSON.ASP_PARAMS := {
   "ASP_ID": string,
-  "ASP_ARGS": JSON.Map String String,
+  "ASP_ARGS": JSON.Map string string,
   "ASP_PLC": string,
   "ASP_TARG_ID": string,
 }
@@ -116,7 +116,7 @@ JSON.Evidence := {
   "EVIDENCE_CONSTRUCTOR": "mt",
 } | { 
   "EVIDENCE_CONSTRUCTOR": "nn",
-  "EVIDENCE_BODY":  string  # String representation of nat "N_ID"
+  "EVIDENCE_BODY":  string  # string representation of nat "N_ID"
 } | { 
   "EVIDENCE_CONSTRUCTOR": "uu",
   "EVIDENCE_BODY":  [
@@ -141,8 +141,8 @@ JSON.AppResultC := {
 } | { 
   "AppResultC_CONSTRUCTOR": "nnc_app",
   "AppResultC_BODY": [
-     string,     # String representation of natural number (N_ID)
-     string       # String representation of a BS
+     string,     # string representation of natural number (N_ID)
+     string       # string representation of a BS
    ]
 } | { 
   "AppResultC_CONSTRUCTOR": "ggc_app",
