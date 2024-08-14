@@ -4,7 +4,7 @@ On this page, the interfaces between what is defined as the Attestation Manager 
 
 The schemas laid out on this page represent the 1.1 release of the MAESTRO JSON Interface.
 
-You may frequently find yourself needing to refer to [the Copland JSON](./Copland--JSON-Interfaces.md) to fully understand some of the references made here.
+You may frequently find yourself needing to refer to [the Copland JSON](./Copland-JSON-Interfaces-(Version-1.1)) to fully understand some of the references made here.
 
 ## Top Level AM Interface
 
