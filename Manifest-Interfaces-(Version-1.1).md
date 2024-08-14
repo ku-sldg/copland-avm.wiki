@@ -7,7 +7,6 @@ The schemas laid out on this page represent the 1.1 release of the MAESTRO JSON 
 ## JSON.Manifest
 ```
 JSON.Manifest := {
-  "ABS_PLC": string,
   "ASPS": string[], # String array of ASP_IDs
   "APPR_ASPS": [string, string][], # Array of 2 element string arrays representing the Plc * ASP_ID
   "UUID_PLCS": string[], 
